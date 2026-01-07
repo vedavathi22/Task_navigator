@@ -20,14 +20,9 @@ const DATA = [
     id: '2',
     name: 'Location',
     city: 'Aagra',
-    image: require('./test3.avif'), // image in same folder
+    image: require('./test3.avif'),
   },
-  {
-    id: '4',
-    name: 'Location',
-    city: 'San Francisco',
-    image: require('./test4.png'), // image in same folder
-  },
+
   {
     id: '4',
     name: 'Location',
@@ -35,12 +30,11 @@ const DATA = [
     image: require('./test1.png'),
   },
   {
-    id: '3',
+    id: '5',
     name: 'Location',
     city: 'Los Angeles',
     image: require('./test2.png'),
   },
-  
 ];
 
 export default function ExploreScreen() {
@@ -101,22 +95,20 @@ const styles = StyleSheet.create({
     paddingVertical: 8,
     marginBottom: 16,
   },
- card: {
-  flexDirection: 'row',
-  padding: 18,
-  borderRadius: 20,
-  backgroundColor: '#f9fafb',
-  marginBottom: 14,
-  overflow: 'hidden',
-},
-
-image: {
-  width: 380,
-  height: 380,
-  borderRadius: 20,
-  marginRight: 12,
-},
-
+  card: {
+    flexDirection: 'row',
+    padding: 18,
+    borderRadius: 20,
+    backgroundColor: '#f9fafb',
+    marginBottom: 14,
+    overflow: 'hidden',
+  },
+  image: {
+    width: 380,
+    height: 380,
+    borderRadius: 20,
+    marginRight: 12,
+  },
   info: { flex: 1, justifyContent: 'center' },
   cardText: { fontSize: 16, fontWeight: '600' },
   city: { fontSize: 13, color: '#6b7280', marginTop: 2 },
